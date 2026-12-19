@@ -1,3 +1,5 @@
+## 0.2.9 (2026-12-19)
+
 ## 0.2.8 (2026-05-07)
 
 
@@ -66,19 +68,4 @@
 ### Performance Improvements
 
 * Redraw frame on resize ([50f035d](https://github.com/FAZuH/tomo/commit/50f035ddb50ff55b737f86411643647c26d98c86)), closes [#36](https://github.com/FAZuH/tomo/issues/36)
-
-## 0.2.4 (2026-05-05)
-
-
-### New Features
-
-* Add -c/--config-path argument ([bb51ecd](https://github.com/FAZuH/tomo/commit/bb51ecddfb1f84ba250766ed70f06261051577eb))
-* Add session tracking ([c7f7a97](https://github.com/FAZuH/tomo/commit/c7f7a97ae0977f8fc411a437f67b279aee34c1f6))
-* Add settings copy and paste keybinds ([c2fb9b5](https://github.com/FAZuH/tomo/commit/c2fb9b52b3398ecb8f231c559a8d9f5a80e60b51)), closes [#33](https://github.com/FAZuH/tomo/issues/33)
-* Add stop alarm keybind ([110c33b](https://github.com/FAZuH/tomo/commit/110c33b9171c144fd0c58f5bdb7f89b41dcf1a2c))
-* Add stop alarm keybind hint ([77ea64c](https://github.com/FAZuH/tomo/commit/77ea64c26c44f1ea7022ee2e02582b668e2d87d8))
-* Improve crash handling ([f4013e7](https://github.com/FAZuH/tomo/commit/f4013e7d38ee2cda5ae5be20c72ff1435d4dcba4))
-* Improve crash handling ([18a7d1a](https://github.com/FAZuH/tomo/commit/18a7d1a633d319c40ee905d391a2c8589546851c))
-* Show paused duration ([5f975d7](https://github.com/FAZuH/tomo/commit/5f975d729b00a773c0493e3eeb0b12946ffcf8a8)), closes [#38](https://github.com/FAZuH/tomo/issues/38)
-* Show remaining focus sessions before a long break ([dcd4cd3](https://github.com/FAZuH/tomo/commit/dcd4cd3927332da81b0028826ea96ccc1da2f8a2)), closes [#39](https://github.com/FAZuH/tomo/issues/39)
 
